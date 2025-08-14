@@ -15,12 +15,12 @@ services:
       - DB_PORT=3306
       - DB_NAME=accounts
       - DB_USER=admin
-      - DB_PASSWORD=admin123
+      - DB_PASSWORD=*******
       # RabbitMQ
       - RABBITMQ_HOST=rmq
       - RABBITMQ_PORT=5672
       - RABBITMQ_USER=test
-      - RABBITMQ_PASS=test
+      - RABBITMQ_PASS=*******
       # Memcached
       - MEMCACHED_HOST=mc
       - MEMCACHED_PORT=11211
@@ -51,7 +51,7 @@ services:
       - MYSQL_ROOT_PASSWORD=admin123
       - MYSQL_DATABASE=accounts
       - MYSQL_USER=admin
-      - MYSQL_PASSWORD=admin123
+      - MYSQL_PASSWORD=*******
     volumes:
       - db_data:/var/lib/mysql
       # If you have a database backup, place it at ./db/init.sql to auto-import on first run
